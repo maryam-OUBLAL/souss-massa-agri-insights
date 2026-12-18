@@ -30,6 +30,10 @@ CSV FAOSTAT  ───┘      raw ─► staging ─► marts
 4. **Recul des cultures gourmandes en eau** : fraises **-41 %** depuis 2010, et forte chute des agrumes en 2023-2024 après plusieurs années sèches.
 
 ## 🖼️ Aperçu
+<img width="1407" height="812" alt="image" src="https://github.com/user-attachments/assets/4afdbc39-a581-4d3b-b590-de803b06061a" />
+<img width="662" height="353" alt="image" src="https://github.com/user-attachments/assets/ec6287f6-eae7-4da2-b871-0a7e7f77a2f5" />
+<img width="677" height="362" alt="image" src="https://github.com/user-attachments/assets/076ec0de-2f31-4fe2-afcc-e02a2a843537" />
+<img width="687" height="360" alt="image" src="https://github.com/user-attachments/assets/0b1cf263-fac8-4c03-8fba-e2acdbd4ab6e" />
 
 
 
